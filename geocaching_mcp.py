@@ -895,7 +895,9 @@ async def liste_caches(listen_code: str, take: int = 100, skip: int = 0) -> dict
 @mcp.tool()
 async def liste_gpx(listen_code: str) -> dict:
     """Speichert eine Bookmarkliste als GPX-Datei (mit Listings und Logs) im Download-Ordner."""
-    code = listen_code.upper()
+    code = listen_code.strip().upper()
+    if not re.fullmatch(r"BM[A-Z0-9]+", code):
+        return {"fehler": "Ungültiger Listen-Code (erwartet BM…)"}
     data = await client().get_web(f"/api/live/v1/gpx/list/{code}", kind="bytes")
     GPX_DIR.mkdir(parents=True, exist_ok=True)
     path = GPX_DIR / f"{code}.gpx"
