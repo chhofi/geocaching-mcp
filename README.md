@@ -83,3 +83,7 @@ Danach Claude neu starten. Dann kannst du einfach fragen, zum Beispiel:
 - Der Server ist bewusst gedrosselt (höchstens 1 Anfrage pro Sekunde).
 - geocaching.com begrenzt, wie viele Listings man in kurzer Zeit laden kann. Ist das Kontingent erschöpft, sagt das Tool Bescheid. Dann einfach später nochmal.
 - Basic-Mitglieder sehen weniger Daten als Premium-Mitglieder.
+
+## Lizenz
+
+MIT, siehe [LICENSE](LICENSE).
